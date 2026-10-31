@@ -63,11 +63,11 @@ I'm a developer passionate about software development, Artificial Intelligence, 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VattemSrishanth&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=E6EDF3" alt="GitHub statistics"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VattemSrishanth&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E6EDF3" alt="Most used languages"/>
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VattemSrishanth&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=E6EDF3" alt="GitHub statistics"/><img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VattemSrishanth&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E6EDF3" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=VattemSrishanth&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=9CA3AF&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=VattemSrishanth&cache_bust=20261031&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=9CA3AF&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
 
 </div>
 
