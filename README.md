@@ -4,108 +4,91 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10121F,45:43258A,100:13A9B7&height=210&section=header&text=Vattem%20Srishanth&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=16" alt="Vattem Srishanth profile banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:18181B,100:FF5C00&height=205&section=header&text=Vattem%20Srishanth&fontSize=42&fontColor=FAFAFA&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20%26%20Distributed%20Systems&descAlignY=58&descSize=15" alt="Vattem Srishanth profile banner"/>
 
 <p>
-Building practical applications, exploring intelligent systems, and turning ideas into reality.
+  <a href="https://github.com/VattemSrishanth">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1000&color=FB923C&center=true&vCenter=true&width=620&lines=Building+production+AI+platforms+%26+scalable+full-stack+apps.;Java+%26+Spring+Boot+%E2%80%A2+React+%26+Next.js+%E2%80%A2+Python+%26+FastAPI;Designing+reliable+systems+with+clean%2C+measurable+engineering." alt="Animated bio tagline"/>
+  </a>
 </p>
 
 <p>
-<a href="https://www.linkedin.com/in/vattem-srishanth-bab60736a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/VattemSrishanth?tab=repositories"><img src="https://img.shields.io/badge/My%20Projects-Explore-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+  <a href="https://www.linkedin.com/in/vattem-srishanth-bab60736a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://mock-interview-bice-seven.vercel.app"><img src="https://img.shields.io/badge/IntervAI-Live%20Platform-FF5C00?style=for-the-badge&logo=vercel&logoColor=white" alt="IntervAI Live Demo"/></a>
+  <a href="https://github.com/VattemSrishanth?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse%20All-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/></a>
 </p>
 
 </div>
 
 ---
 
-## About Me
+## Featured Engineering Projects
 
-I'm a developer passionate about software development, Artificial Intelligence, and creating useful digital experiences.
-
-- 💻 Exploring full-stack web development.
-- 🤖 Interested in AI, Machine Learning, and intelligent applications.
-- 🚀 Building projects to solve practical problems.
-- 📚 Continuously learning and improving my technical skills.
-- 🤝 Open to collaborating on interesting development projects.
-
----
-
-## Technical Skills
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,java,python,javascript,typescript&theme=dark" alt="Programming languages"/>
-</p>
-
-### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="Frontend technologies"/>
-</p>
-
-### Backend & Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend and database technologies"/>
-</p>
-
-### AI/ML & Developer Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=sklearn,git,github,vscode&theme=dark" alt="AI and development tools"/>
-</p>
+| Project | Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **[IntervAI](https://github.com/VattemSrishanth/mock-interview)** | `Java 21` `Spring Boot` `React` `PostgreSQL` `Gemini` | AI mock interview simulator, live code sandbox, recruiter ATS pipeline & UPI credit wallet | [Repository](https://github.com/VattemSrishanth/mock-interview) · [Live App](https://mock-interview-bice-seven.vercel.app) |
+| **[Traffic Prediction & Route Planner](https://github.com/VattemSrishanth/Traffic-Prediction-and-Route-Planner)** | `Next.js 14` `TypeScript` `FastAPI` `Leaflet` `ML` | AI-powered global traffic congestion forecasting & intelligent multi-route optimization | [Repository](https://github.com/VattemSrishanth/Traffic-Prediction-and-Route-Planner) |
+| **[Movie Recommendation System](https://github.com/VattemSrishanth/Movie-Recommendation-System)** | `Python` `Scikit-learn` `React` `Node.js` | Hybrid content & collaborative similarity recommendation engine with fast inference | [Repository](https://github.com/VattemSrishanth/Movie-Recommendation-System) |
+| **[Event Registration Platform](https://github.com/VattemSrishanth/Event-Registration)** | `JavaScript` `Node.js` `MongoDB` `Express` | Full-stack campus event registration, attendee workflow & management portal | [Repository](https://github.com/VattemSrishanth/Event-Registration) |
+| **[IP2 AIML Showcase](https://github.com/VattemSrishanth/IP2-AIML)** | `JavaScript` `Python` `ML` | Applied Artificial Intelligence & Machine Learning experiments and interactive modules | [Repository](https://github.com/VattemSrishanth/IP2-AIML) |
 
 ---
 
-## GitHub Statistics
+## Live GitHub Telemetry & Contributions
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VattemSrishanth&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=E6EDF3" alt="GitHub statistics"/><img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VattemSrishanth&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E6EDF3" alt="Most used languages"/>
+<img width="49%" src="./assets/github-stats.svg" alt="Vattem Srishanth GitHub Telemetry"/>&nbsp;<img width="49%" src="./assets/top-langs.svg" alt="Vattem Srishanth Top Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=VattemSrishanth&cache_bust=20261031&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=9CA3AF&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
+<img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VattemSrishanth&theme=github_dark" alt="GitHub Contribution Profile Summary"/>
+
+<br/><br/>
+
+<img width="72%" src="https://streak-stats.demolab.com?user=VattemSrishanth&hide_border=true&background=09090B&ring=FF5C00&fire=FB923C&currStreakLabel=FB923C&sideLabels=A1A1AA&dates=71717A&currStreakNum=FAFAFA&sideNums=FAFAFA" alt="GitHub Contribution Streak"/>
 
 </div>
 
 ---
 
-## Contribution Activity
+## Core Tech Stack
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VattemSrishanth&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=22D3EE&area=true&hide_border=true" alt="GitHub contribution activity"/>
+<img src="https://skillicons.dev/icons?i=java,spring,python,js,ts,react,nextjs,tailwind,nodejs,express&perline=10&theme=dark" alt="Languages and Frameworks"/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sklearn,fastapi,docker,git,github,vercel,vscode&perline=10&theme=dark" alt="Databases AI and Infrastructure"/>
 
 </div>
 
 ---
 
-## What I'm Exploring
+## Focus Areas
 
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
 
-**Web Development**
+**Full-Stack Architecture**
 
-Building responsive and user-friendly applications.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**Artificial Intelligence**
-
-Exploring machine learning and intelligent solutions.
+Designing end-to-end web systems with React/Next.js frontends and Spring Boot / FastAPI / Node backends.
 
 </td>
 <td width="33%" align="center" valign="top">
 
-**Project Development**
+**Applied AI & ML**
 
-Turning ideas into practical software.
+Integrating LLM pipelines, evaluation scoring engines, NLP workflows, and predictive ML models into real apps.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+**Developer Experience**
+
+Shipping clean interfaces, automated test suites, observability, and reliable production deployments.
 
 </td>
 </tr>
@@ -113,18 +96,10 @@ Turning ideas into practical software.
 
 ---
 
-## Let's Connect
-
 <div align="center">
-
-I'm always interested in learning, sharing ideas, and collaborating on meaningful projects.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/vattem-srishanth-bab60736a/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-
-<br/><br/>
-
-<sub>Keep learning. Keep building. Keep improving.</sub>
-
+  <a href="https://www.linkedin.com/in/vattem-srishanth-bab60736a/">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,55:18181B,100:FF5C00&height=90&section=footer" alt="Footer wave"/>
+  </a>
+  <br/>
+  <sub>Always shipping · Automated profile telemetry updated every 12 hours via GitHub Actions</sub>
 </div>
