@@ -1,6 +1,9 @@
 <svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages for VattemSrishanth">
+  <clipPath id="langsCardClip">
+    <rect x="0.5" y="0.5" width="494" height="194" rx="12"/>
+  </clipPath>
   <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#09090B" stroke="#27272A"/>
-  <rect x="0.5" y="0.5" width="494" height="3" rx="1.5" fill="#FF5C00"/>
+  <rect x="0.5" y="0.5" width="494" height="3" fill="#FF5C00" clip-path="url(#langsCardClip)"/>
   <text x="24" y="34" fill="#FAFAFA" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">Most Used Languages</text>
   <text x="24" y="54" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="11">COMPUTED ACROSS ORIGINAL PUBLIC REPOSITORIES</text>
 

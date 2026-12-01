@@ -102,10 +102,13 @@ def collect_profile_data() -> dict:
 def render_stats_svg(data: dict) -> str:
     top_lang = data["languages"][0][0] if data["languages"] else "JavaScript"
     return f"""<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Overview Stats for {USERNAME}">
+  <clipPath id="statsClip">
+    <rect x="0.5" y="0.5" width="494" height="194" rx="12"/>
+  </clipPath>
   <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#09090B" stroke="#27272A"/>
-  <rect x="0.5" y="0.5" width="494" height="3" rx="1.5" fill="#FF5C00"/>
-  <text x="24" y="34" fill="#FAFAFA" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">{USERNAME} · Engineering Telemetry</text>
-  <text x="24" y="54" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="11">LIVE PUBLIC REPOSITORY &amp; CONTRIBUTION SNAPSHOT</text>
+  <rect x="0.5" y="0.5" width="494" height="3" fill="#FF5C00" clip-path="url(#statsClip)"/>
+  <text x="24" y="34" fill="#FAFAFA" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">{USERNAME} · GitHub Statistics</text>
+  <text x="24" y="54" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="11">LIVE REPOSITORY &amp; CONTRIBUTION SNAPSHOT</text>
 
   <line x1="24" y1="68" x2="471" y2="68" stroke="#27272A"/>
 
@@ -161,8 +164,11 @@ def render_langs_svg(data: dict) -> str:
         )
 
     return f"""<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages for {USERNAME}">
+  <clipPath id="langsCardClip">
+    <rect x="0.5" y="0.5" width="494" height="194" rx="12"/>
+  </clipPath>
   <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#09090B" stroke="#27272A"/>
-  <rect x="0.5" y="0.5" width="494" height="3" rx="1.5" fill="#FF5C00"/>
+  <rect x="0.5" y="0.5" width="494" height="3" fill="#FF5C00" clip-path="url(#langsCardClip)"/>
   <text x="24" y="34" fill="#FAFAFA" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">Most Used Languages</text>
   <text x="24" y="54" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="11">COMPUTED ACROSS ORIGINAL PUBLIC REPOSITORIES</text>
 
@@ -179,8 +185,11 @@ def render_langs_svg(data: dict) -> str:
 
 
 def render_header_banner_svg() -> str:
-    return f"""<svg width="900" height="200" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vattem Srishanth — Full-Stack &amp; AI Systems Engineer">
+    return f"""<svg width="900" height="200" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vattem Srishanth — Full-Stack Developer and AI ML Enthusiast">
   <defs>
+    <clipPath id="hdrClip">
+      <rect x="0.5" y="0.5" width="899" height="199" rx="14"/>
+    </clipPath>
     <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#09090B"/>
       <stop offset="55%" stop-color="#141418"/>
@@ -189,10 +198,10 @@ def render_header_banner_svg() -> str:
     <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FF5C00"/>
       <stop offset="50%" stop-color="#FB923C"/>
-      <stop offset="100%" stop-color="#FF5C00" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FF5C00" stop-opacity="0.25"/>
     </linearGradient>
     <radialGradient id="glowOrange" cx="85%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="#FF5C00" stop-opacity="0.24"/>
+      <stop offset="0%" stop-color="#FF5C00" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
     </radialGradient>
     <pattern id="gridPattern" width="28" height="28" patternUnits="userSpaceOnUse">
@@ -200,28 +209,31 @@ def render_header_banner_svg() -> str:
     </pattern>
   </defs>
 
-  <rect x="0.5" y="0.5" width="899" height="199" rx="14" fill="url(#hdrGrad)" stroke="#27272A"/>
-  <rect x="1" y="1" width="898" height="198" rx="14" fill="url(#gridPattern)"/>
-  <rect x="1" y="1" width="898" height="198" rx="14" fill="url(#glowOrange)"/>
-  <rect x="0.5" y="0.5" width="899" height="3.5" rx="2" fill="url(#accentBar)"/>
+  <g clip-path="url(#hdrClip)">
+    <rect x="0" y="0" width="900" height="200" fill="url(#hdrGrad)"/>
+    <rect x="0" y="0" width="900" height="200" fill="url(#gridPattern)"/>
+    <rect x="0" y="0" width="900" height="200" fill="url(#glowOrange)"/>
+    <rect x="0" y="0" width="900" height="3.5" fill="url(#accentBar)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="199" rx="14" stroke="#27272A"/>
 
   <g transform="translate(450, 74)">
     <text x="0" y="0" text-anchor="middle" fill="#FAFAFA" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Vattem Srishanth</text>
-    <text x="0" y="34" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.4">FULL-STACK SOFTWARE ENGINEER  ·  AI &amp; DISTRIBUTED SYSTEMS</text>
+    <text x="0" y="34" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.5">FULL-STACK DEVELOPER  ·  AI/ML ENTHUSIAST</text>
   </g>
 
   <g transform="translate(262, 134)">
     <rect x="0" y="0" width="112" height="26" rx="13" fill="#18181B" stroke="#27272A"/>
     <circle cx="15" cy="13" r="3.5" fill="#FF5C00"/>
-    <text x="64" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">Java · Spring</text>
+    <text x="64" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">Web Apps</text>
 
     <rect x="124" y="0" width="126" height="26" rx="13" fill="#18181B" stroke="#27272A"/>
     <circle cx="139" cy="13" r="3.5" fill="#38BDF8"/>
-    <text x="195" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">React · Next.js</text>
+    <text x="195" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">AI &amp; ML Models</text>
 
     <rect x="262" y="0" width="114" height="26" rx="13" fill="#18181B" stroke="#27272A"/>
     <circle cx="277" cy="13" r="3.5" fill="#10B981"/>
-    <text x="326" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">Python · AI/ML</text>
+    <text x="326" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">Problem Solver</text>
   </g>
 </svg>
 """
@@ -230,6 +242,9 @@ def render_header_banner_svg() -> str:
 def render_footer_banner_svg() -> str:
     return """<svg width="900" height="56" viewBox="0 0 900 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer divider">
   <defs>
+    <clipPath id="ftrClip">
+      <rect x="0.5" y="0.5" width="899" height="55" rx="12"/>
+    </clipPath>
     <linearGradient id="ftrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#09090B"/>
       <stop offset="50%" stop-color="#18181B"/>
@@ -241,9 +256,12 @@ def render_footer_banner_svg() -> str:
       <stop offset="100%" stop-color="#27272A"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="899" height="55" rx="12" fill="url(#ftrGrad)" stroke="#27272A"/>
-  <rect x="24" y="0.5" width="852" height="2" fill="url(#ftrLine)"/>
-  <text x="450" y="33" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="0.6">KEEP SHIPPING  ·  OPEN TO FULL-STACK &amp; AI ENGINEERING COLLABORATIONS</text>
+  <g clip-path="url(#ftrClip)">
+    <rect x="0" y="0" width="900" height="56" fill="url(#ftrGrad)"/>
+    <rect x="0" y="0" width="900" height="2" fill="url(#ftrLine)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="55" rx="12" stroke="#27272A"/>
+  <text x="450" y="33" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="0.6">KEEP LEARNING  ·  KEEP BUILDING  ·  KEEP IMPROVING</text>
 </svg>
 """
 
