@@ -1,0 +1,29 @@
+<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Overview Stats for VattemSrishanth">
+  <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#09090B" stroke="#27272A"/>
+  <rect x="0.5" y="0.5" width="494" height="3" rx="1.5" fill="#FF5C00"/>
+  <text x="24" y="34" fill="#FAFAFA" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">VattemSrishanth · Engineering Telemetry</text>
+  <text x="24" y="54" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="11">LIVE PUBLIC REPOSITORY &amp; CONTRIBUTION SNAPSHOT</text>
+
+  <line x1="24" y1="68" x2="471" y2="68" stroke="#27272A"/>
+
+  <g transform="translate(24, 86)">
+    <text x="0" y="12" fill="#A1A1AA" font-family="Segoe UI, Inter, sans-serif" font-size="12">Total Contributions</text>
+    <text x="195" y="12" fill="#FF5C00" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">559</text>
+
+    <text x="0" y="38" fill="#A1A1AA" font-family="Segoe UI, Inter, sans-serif" font-size="12">Public Repositories</text>
+    <text x="195" y="38" fill="#FAFAFA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">7 (6 original)</text>
+
+    <text x="0" y="64" fill="#A1A1AA" font-family="Segoe UI, Inter, sans-serif" font-size="12">Primary Language</text>
+    <text x="195" y="64" fill="#10B981" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">JavaScript</text>
+
+    <text x="0" y="90" fill="#A1A1AA" font-family="Segoe UI, Inter, sans-serif" font-size="12">Stars · Followers</text>
+    <text x="195" y="90" fill="#FAFAFA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">0 stars · 3 followers</text>
+  </g>
+
+  <g transform="translate(362, 86)">
+    <rect x="0" y="0" width="108" height="88" rx="10" fill="#121215" stroke="#27272A"/>
+    <text x="54" y="28" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="10">STREAK</text>
+    <text x="54" y="54" text-anchor="middle" fill="#FB923C" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="800">53</text>
+    <text x="54" y="72" text-anchor="middle" fill="#71717A" font-family="Segoe UI, Inter, sans-serif" font-size="11">days active</text>
+  </g>
+</svg>
