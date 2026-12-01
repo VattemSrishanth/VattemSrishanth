@@ -4,11 +4,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:18181B,100:FF5C00&height=205&section=header&text=Vattem%20Srishanth&fontSize=42&fontColor=FAFAFA&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20%26%20Distributed%20Systems&descAlignY=58&descSize=15" alt="Vattem Srishanth profile banner"/>
+<img width="100%" src="./assets/header-banner.svg" alt="Vattem Srishanth profile banner"/>
 
 <p>
   <a href="https://github.com/VattemSrishanth">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1000&color=FB923C&center=true&vCenter=true&width=620&lines=Building+production+AI+platforms+%26+scalable+full-stack+apps.;Java+%26+Spring+Boot+%E2%80%A2+React+%26+Next.js+%E2%80%A2+Python+%26+FastAPI;Designing+reliable+systems+with+clean%2C+measurable+engineering." alt="Animated bio tagline"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1000&color=FB923C&center=true&vCenter=true&width=720&lines=Building+production+AI+platforms+%26+scalable+full-stack+apps;Java+%2B+Spring+Boot+%E2%80%A2+React+%2B+Next.js+%E2%80%A2+Python+%2B+FastAPI;Designing+reliable+systems+with+clean+engineering" alt="Animated bio tagline"/>
   </a>
 </p>
 
@@ -98,8 +98,8 @@ Shipping clean interfaces, automated test suites, observability, and reliable pr
 
 <div align="center">
   <a href="https://www.linkedin.com/in/vattem-srishanth-bab60736a/">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,55:18181B,100:FF5C00&height=90&section=footer" alt="Footer wave"/>
+    <img width="100%" src="./assets/footer-banner.svg" alt="Footer banner"/>
   </a>
   <br/>
-  <sub>Always shipping · Automated profile telemetry updated every 12 hours via GitHub Actions</sub>
+  <sub>Automated profile telemetry updated every 12 hours via GitHub Actions</sub>
 </div>
