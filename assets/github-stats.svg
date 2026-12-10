@@ -11,7 +11,7 @@
 
   <g transform="translate(24, 86)">
     <text x="0" y="12" fill="#A1A1AA" font-family="Segoe UI, Inter, sans-serif" font-size="12">Total Contributions</text>
-    <text x="195" y="12" fill="#FF5C00" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">708</text>
+    <text x="195" y="12" fill="#FF5C00" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">720</text>
 
     <text x="0" y="38" fill="#A1A1AA" font-family="Segoe UI, Inter, sans-serif" font-size="12">Public Repositories</text>
     <text x="195" y="38" fill="#FAFAFA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">9 (8 original)</text>
@@ -20,7 +20,7 @@
     <text x="195" y="64" fill="#10B981" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">JavaScript</text>
 
     <text x="0" y="90" fill="#A1A1AA" font-family="Segoe UI, Inter, sans-serif" font-size="12">Stars · Followers</text>
-    <text x="195" y="90" fill="#FAFAFA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">0 stars · 4 followers</text>
+    <text x="195" y="90" fill="#FAFAFA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">0 stars · 7 followers</text>
   </g>
 
   <g transform="translate(362, 86)">
