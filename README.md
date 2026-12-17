@@ -67,11 +67,11 @@ I'm a developer passionate about software development, Artificial Intelligence, 
 
 <br/><br/>
 
-<img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VattemSrishanth&theme=github_dark" alt="GitHub Contribution Profile Summary"/>
+<img width="99%" src="./assets/contribution-highlights.svg" alt="Vattem Srishanth Contribution Activity and Milestones"/>
 
 <br/><br/>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=VattemSrishanth&hide_border=true&background=09090B&ring=FF5C00&fire=FB923C&currStreakLabel=FB923C&sideLabels=A1A1AA&dates=71717A&currStreakNum=FAFAFA&sideNums=FAFAFA" alt="GitHub Contribution Streak"/>
+<img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VattemSrishanth&theme=github_dark" alt="GitHub Contribution Profile Summary"/>
 
 </div>
 
