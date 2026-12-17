@@ -277,110 +277,47 @@ def render_stats_svg(data: dict) -> str:
 
 
 def render_contributions_bento_svg(data: dict) -> str:
-    days = data.get("calendar_days", [])
-    # Align the trailing 36 week-columns (Sun..Sat) cleanly from the real GitHub calendar
-    cols = []
-    if days:
-        parsed = []
-        for iso_str, lvl in days:
-            try:
-                parsed.append((datetime.strptime(iso_str, "%Y-%m-%d"), lvl))
-            except Exception:
-                continue
-        if parsed:
-            last_dt = parsed[-1][0]
-            last_sun_offset = (last_dt.weekday() + 1) % 7  # Sun=0..Sat=6
-            total_slots = 36 * 7
-            visible = parsed[-(35 * 7 + last_sun_offset + 1):]
-            day_lookup = {dt.strftime("%Y-%m-%d"): lvl for dt, lvl in visible}
-            first_dt = visible[0][0]
-            start_pad = (first_dt.weekday() + 1) % 7
-            grid_cells = []
-            for idx in range(total_slots):
-                col = idx // 7
-                row = idx % 7
-                # Compute date relative to first_dt minus start_pad
-                from datetime import timedelta
-                cell_dt = first_dt + timedelta(days=idx - start_pad)
-                cell_iso = cell_dt.strftime("%Y-%m-%d")
-                if cell_dt <= last_dt and cell_iso in day_lookup:
-                    lvl = day_lookup[cell_iso]
-                    color = HEATMAP_COLORS.get(lvl, "#18181B")
-                    cx = 24 + col * 10
-                    cy = 30 + row * 10
-                    grid_cells.append(f'<rect x="{cx}" y="{cy}" width="7" height="7" rx="1.5" fill="{color}"/>')
-            cols = grid_cells
-
-    heatmap_rects = "".join(cols)
     active_days_val = data.get("active_days") or 0
+    font_sans = "Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif"
 
-    return f"""<svg width="990" height="204" viewBox="0 0 990 204" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Contribution Highlights for {USERNAME}">
+    return f"""<svg width="990" height="156" viewBox="0 0 990 156" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Contribution Highlights for {USERNAME}">
   <defs>
     <clipPath id="bentoClip">
-      <rect x="0.5" y="0.5" width="989" height="203" rx="12"/>
+      <rect x="0.5" y="0.5" width="989" height="155" rx="12"/>
     </clipPath>
     <linearGradient id="bentoAccent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FF5C00"/>
-      <stop offset="55%" stop-color="#FB923C"/>
-      <stop offset="100%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FF5C00" stop-opacity="0.35"/>
     </linearGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="989" height="203" rx="12" fill="#09090B" stroke="#27272A"/>
+  <rect x="0.5" y="0.5" width="989" height="155" rx="12" fill="#09090B" stroke="#27272A"/>
   <rect x="0.5" y="0.5" width="989" height="3" fill="url(#bentoAccent)" clip-path="url(#bentoClip)"/>
 
-  <text x="24" y="34" fill="#FAFAFA" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">Contribution Activity &amp; Milestones</text>
-  <text x="24" y="53" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="11">GITHUB OUTPUT SNAPSHOT  ·  ALL-TIME VOLUME &amp; ROLLING HEATMAP</text>
-
-  <g transform="translate(804, 21)">
-    <rect x="0" y="0" width="162" height="26" rx="13" fill="#18181B" stroke="#27272A"/>
-    <circle cx="15" cy="13" r="3.5" fill="#10B981"/>
-    <text x="90" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600">VERIFIED TELEMETRY</text>
+  <!-- Column 1: Total Contributions -->
+  <g transform="translate(165, 0)">
+    <text x="0" y="58" text-anchor="middle" fill="#FAFAFA" font-family="{font_sans}" font-size="34" font-weight="700">{data["total_contributions"]}</text>
+    <text x="0" y="88" text-anchor="middle" fill="#FF5C00" font-family="{font_sans}" font-size="14" font-weight="600">Total Contributions</text>
+    <text x="0" y="114" text-anchor="middle" fill="#71717A" font-family="{font_sans}" font-size="12" font-weight="400">{data["total_range"]}</text>
   </g>
 
-  <line x1="24" y1="67" x2="966" y2="67" stroke="#27272A"/>
+  <line x1="330" y1="30" x2="330" y2="126" stroke="#27272A" stroke-width="1"/>
 
-  <!-- Tile 1: Total Contributions -->
-  <g transform="translate(24, 82)">
-    <rect x="0" y="0" width="164" height="102" rx="10" fill="#121215" stroke="#27272A"/>
-    <rect x="16" y="14" width="32" height="3" rx="1.5" fill="#FF5C00"/>
-    <text x="16" y="34" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="600">CONTRIBUTIONS</text>
-    <text x="16" y="66" fill="#FAFAFA" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="800">{data["total_contributions"]}</text>
-    <text x="16" y="86" fill="#71717A" font-family="Segoe UI, Inter, sans-serif" font-size="11">{data["total_range"]}</text>
+  <!-- Column 2: Active Days -->
+  <g transform="translate(495, 0)">
+    <text x="0" y="58" text-anchor="middle" fill="#10B981" font-family="{font_sans}" font-size="34" font-weight="700">{active_days_val}</text>
+    <text x="0" y="88" text-anchor="middle" fill="#E4E4E7" font-family="{font_sans}" font-size="14" font-weight="600">Active Days</text>
+    <text x="0" y="114" text-anchor="middle" fill="#71717A" font-family="{font_sans}" font-size="12" font-weight="400">Past 12 months</text>
   </g>
 
-  <!-- Tile 2: Active Coding Days -->
-  <g transform="translate(202, 82)">
-    <rect x="0" y="0" width="164" height="102" rx="10" fill="#121215" stroke="#27272A"/>
-    <rect x="16" y="14" width="32" height="3" rx="1.5" fill="#10B981"/>
-    <text x="16" y="34" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="600">ACTIVE DAYS (1Y)</text>
-    <text x="16" y="66" fill="#10B981" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="800">{active_days_val}</text>
-    <text x="16" y="86" fill="#71717A" font-family="Segoe UI, Inter, sans-serif" font-size="11">days with commits</text>
-  </g>
+  <line x1="660" y1="30" x2="660" y2="126" stroke="#27272A" stroke-width="1"/>
 
-  <!-- Tile 3: Longest Streak -->
-  <g transform="translate(380, 82)">
-    <rect x="0" y="0" width="164" height="102" rx="10" fill="#121215" stroke="#27272A"/>
-    <rect x="16" y="14" width="32" height="3" rx="1.5" fill="#FB923C"/>
-    <text x="16" y="34" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="600">LONGEST STREAK</text>
-    <text x="16" y="66" fill="#FB923C" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="800">{data["longest_streak"]}d</text>
-    <text x="16" y="86" fill="#71717A" font-family="Segoe UI, Inter, sans-serif" font-size="11">{data["longest_range"]}</text>
-  </g>
-
-  <!-- Right Panel: 36-Week Live Activity Matrix -->
-  <g transform="translate(560, 82)">
-    <rect x="0" y="0" width="406" height="102" rx="10" fill="#121215" stroke="#27272A"/>
-    <text x="24" y="20" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="600">RECENT 36-WEEK CADENCE</text>
-    <g transform="translate(278, 12)">
-      <text x="0" y="7" fill="#71717A" font-family="Segoe UI, Inter, sans-serif" font-size="9.5">Less</text>
-      <rect x="26" y="0" width="7" height="7" rx="1.5" fill="#18181B"/>
-      <rect x="36" y="0" width="7" height="7" rx="1.5" fill="#431407"/>
-      <rect x="46" y="0" width="7" height="7" rx="1.5" fill="#9A3412"/>
-      <rect x="56" y="0" width="7" height="7" rx="1.5" fill="#EA580C"/>
-      <rect x="66" y="0" width="7" height="7" rx="1.5" fill="#FB923C"/>
-      <text x="79" y="7" fill="#71717A" font-family="Segoe UI, Inter, sans-serif" font-size="9.5">More</text>
-    </g>
-    {heatmap_rects}
+  <!-- Column 3: Longest Streak -->
+  <g transform="translate(825, 0)">
+    <text x="0" y="58" text-anchor="middle" fill="#FB923C" font-family="{font_sans}" font-size="34" font-weight="700">{data["longest_streak"]} Days</text>
+    <text x="0" y="88" text-anchor="middle" fill="#E4E4E7" font-family="{font_sans}" font-size="14" font-weight="600">Longest Streak</text>
+    <text x="0" y="114" text-anchor="middle" fill="#71717A" font-family="{font_sans}" font-size="12" font-weight="400">{data["longest_range"]}</text>
   </g>
 </svg>
 """
