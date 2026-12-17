@@ -409,18 +409,14 @@ def render_header_banner_svg() -> str:
     <text x="0" y="34" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.5">FULL-STACK DEVELOPER  ·  AI/ML ENTHUSIAST</text>
   </g>
 
-  <g transform="translate(262, 134)">
-    <rect x="0" y="0" width="112" height="26" rx="13" fill="#18181B" stroke="#27272A"/>
-    <circle cx="15" cy="13" r="3.5" fill="#FF5C00"/>
-    <text x="64" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">Web Apps</text>
+  <g transform="translate(307, 134)">
+    <rect x="0" y="0" width="156" height="28" rx="14" fill="#18181B" stroke="#27272A"/>
+    <circle cx="16" cy="14" r="3.5" fill="#FF5C00"/>
+    <text x="86" y="18" text-anchor="middle" fill="#E4E4E7" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12" font-weight="600">Web Applications</text>
 
-    <rect x="124" y="0" width="126" height="26" rx="13" fill="#18181B" stroke="#27272A"/>
-    <circle cx="139" cy="13" r="3.5" fill="#38BDF8"/>
-    <text x="195" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">AI &amp; ML Models</text>
-
-    <rect x="262" y="0" width="114" height="26" rx="13" fill="#18181B" stroke="#27272A"/>
-    <circle cx="277" cy="13" r="3.5" fill="#10B981"/>
-    <text x="326" y="17" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">Problem Solver</text>
+    <rect x="170" y="0" width="116" height="28" rx="14" fill="#18181B" stroke="#27272A"/>
+    <circle cx="186" cy="14" r="3.5" fill="#38BDF8"/>
+    <text x="236" y="18" text-anchor="middle" fill="#E4E4E7" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12" font-weight="600">ML Models</text>
   </g>
 </svg>
 """
