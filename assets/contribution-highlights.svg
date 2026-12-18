@@ -15,7 +15,7 @@
 
   <!-- Column 1: Total Contributions -->
   <g transform="translate(165, 0)">
-    <text x="0" y="58" text-anchor="middle" fill="#FAFAFA" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="700">768</text>
+    <text x="0" y="58" text-anchor="middle" fill="#FAFAFA" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="700">770</text>
     <text x="0" y="88" text-anchor="middle" fill="#FF5C00" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600">Total Contributions</text>
     <text x="0" y="114" text-anchor="middle" fill="#71717A" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="400">Jul 26, 2025 - Present</text>
   </g>
